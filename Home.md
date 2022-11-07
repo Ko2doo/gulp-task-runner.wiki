@@ -1,5 +1,3 @@
-# Добро пожаловать в gulp-task-runner wiki!
-
 ## Особенности сборки
 * используется препроцессор [SCSS](https://sass-lang.com/)
 * используется транспайлер [Babel](https://babeljs.io/) для поддержки современного JavaScript (ES6) в браузерах
