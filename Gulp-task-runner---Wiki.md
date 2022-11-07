@@ -13,6 +13,7 @@
 * используется [Eslint](https://eslint.org/)
 
 ***
+
 ## Установка
 * установите node.js
    * 1 способ: Обычная установка [NodeJS](https://nodejs.org/en/)
